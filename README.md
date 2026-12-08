@@ -4,6 +4,10 @@ Acme People is an employee self-service app for profile details, leave balances,
 leave history, and company leave policy. The frontend is React and TypeScript;
 the API is FastAPI; PostgreSQL stores employee and policy data.
 
+## Demo video
+
+[Watch the Acme People walkthrough & edge-case demo (Google Drive)](https://drive.google.com/drive/folders/1nZGFpYCIpVkajYtbdhCnOUimacD6NeG9?usp=sharing)
+
 ## Run the app
 
 You need Docker Desktop with Docker Compose. From the project folder, create
