@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-canvas: #f7f6f2;
+  --color-surface: #ffffff;
+  --color-subtle: #eceae3;
+  --color-border: #e5e3dc;
+  --color-ink: #262522;
+  --color-muted: #78756e;
+  --color-accent: #262522;
+  --color-accent-ink: #ffffff;
+  --color-approved-bg: #dde9dc;
+  --color-approved-ink: #2f5d3a;
+  --color-pending-bg: #f3e4c2;
+  --color-pending-ink: #7a5a12;
+  --color-rejected-bg: #f1d9d5;
+  --color-rejected-ink: #8a3a2e;
+  color-scheme: light;
+}
+
+[data-theme='dark'] {
+  --color-canvas: #141413;
+  --color-surface: #1e1d1b;
+  --color-subtle: #282724;
+  --color-border: #2e2d2a;
+  --color-ink: #f4f3ef;
+  --color-muted: #9e9b93;
+  --color-accent: #eae7df;
+  --color-accent-ink: #141413;
+  --color-approved-bg: #1e3b2f;
+  --color-approved-ink: #8ccba5;
+  --color-pending-bg: #3a2f17;
+  --color-pending-ink: #e0b35a;
+  --color-rejected-bg: #3b2220;
+  --color-rejected-ink: #e0968a;
+  color-scheme: dark;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+@keyframes typing-dot {
+  0%,
+  80%,
+  100% {
+    opacity: 0.35;
+    transform: translateY(0);
+  }
+  40% {
+    opacity: 1;
+    transform: translateY(-2px);
+  }
+}
+
+.typing-dot {
+  animation: typing-dot 1.2s infinite ease-in-out;
+}
+
+.typing-dot:nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+.typing-dot:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .typing-dot {
+    animation: none;
+    opacity: 0.7;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

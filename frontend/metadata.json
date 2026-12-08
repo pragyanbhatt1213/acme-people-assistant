@@ -1,0 +1,6 @@
+{
+  "name": "Acme People",
+  "description": "Secure internal employee self-service chatbot for profile, leave balance, leave history, and leave policy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,22 @@
+{
+  "request_id": "req_policy_fixture",
+  "status": "success",
+  "code": null,
+  "message": "Here is what the Acme leave policy says:",
+  "widget": {
+    "type": "policy_reference",
+    "data": {
+      "sections": [
+        {
+          "section_id": "CASUAL_QUOTA",
+          "title": "Casual leave entitlement",
+          "content": "Each full-time employee receives 8 days of Casual leave per leave year. Casual leave may be taken for up to 3 consecutive days at a time.",
+          "version": "1.0",
+          "effective_from": "2026-01-01"
+        }
+      ]
+    }
+  },
+  "retryable": false,
+  "retry_after_seconds": null
+}
